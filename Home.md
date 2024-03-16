@@ -17,8 +17,7 @@
 
 
 
-將嵌入式網址格式貼上：https://www.youtube.com/watch?v=NZaVcZNg4d8&ab_channel=%E9%81%94%E5%BA%B7.come%E7%AC%91Tube
-
-
+請點擊觀看 YouTube 影片：  
+[![影片截圖](https://img.youtube.com/vi/NZaVcZNg4d8/0.jpg)](https://www.youtube.com/watch?v=NZaVcZNg4d8&ab_channel=%E9%81%94%E5%BA%B7.come%E7%AC%91Tube)
 
 
