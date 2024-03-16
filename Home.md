@@ -11,8 +11,6 @@
 
 
 3. 顯示圖片：
-
-```markdown
 ![可愛小狗](https://assets-global.website-files.com/60d196db74a1e36ff16ebd5d/63c117f19e248b737369b165_puppy-g3237d6104_1920.jpg)
 
 
