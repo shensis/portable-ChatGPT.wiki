@@ -1,1 +1,1 @@
-Welcome to the portable-ChatGPT wiki!
+期末專題作業(AI門鈴)
