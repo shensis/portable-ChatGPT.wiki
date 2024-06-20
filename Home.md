@@ -1,1 +1,1 @@
-Welcome to the portable-ChatGPT wiki!
+AI門鈴報告
